@@ -31,9 +31,10 @@
 
 ## 🌸 About Me
 
-- 👩🏻‍💻 19 years old & passionate about programming  
+- 👩🏻‍💻 19 years old & passionate about programming
+- 🙇‍♀️ Currently studying C at 42 Lisboa
 - 📚 Always learning something new  
-- 🚀 Building productivity and study-focused apps  
+- 🚀 Building productivity
 - 🎨 Drawing lover  
 
 ---
@@ -48,8 +49,3 @@
   <img src="https://img.shields.io/badge/-LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
----
-
-## 💫 Fun Fact
-
-I love drawing ✏️🎨 and mixing creativity with technology 💗

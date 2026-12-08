@@ -56,7 +56,6 @@
 | [Python-Modules](https://github.com/Marcela3-lab/Python-Modules) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="25" alt="Python"/> | 42 Lisboa |
 | [A-Maze-Ing](https://github.com/Marcela3-lab/A-Maze-Ing) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="25" alt="Python"/> | 42 Lisboa |
 | [Fly-in](https://github.com/Marcela3-lab/Fly-in) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="25" alt="Python"/> | 42 Lisboa |
-| [Liftb](https://github.com/Marcela3-lab/Liftb) | — | 42 Lisboa |
 | PAP | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="25" alt="Flutter"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="25" alt="PHP"/> | Personal |
 | [Hamburgueria_LandingPage](https://github.com/Marcela3-lab/Hamburgueria_LandingPage) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="25" alt="HTML"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="25" alt="CSS"/> | Personal |
 
